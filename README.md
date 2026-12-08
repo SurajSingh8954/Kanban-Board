@@ -32,15 +32,9 @@ Kanban-Board/
 ├── script.js
 └── README.md
 
-## How to Run
-
-1. Clone this repository.
-2. Open the project folder in VS Code.
-3. Open index.html in your browser.
 
 ## Author
 
 Suraj Singh
 
-GitHub: [SurajSingh8954](https://github.com/SurajSingh8954)
   
